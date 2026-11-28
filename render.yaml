@@ -1,0 +1,17 @@
+# Render Blueprint — deploys NagarSwach as a single web service.
+# Uses mongodb-memory-server (in-memory DB) — no external database needed.
+# ⚠️ All data resets on every deploy/restart.
+services:
+  - type: web
+    name: nagarswach
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: JWT_SECRET
+        generateValue: true
