@@ -7,11 +7,11 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import mongoose from 'mongoose';
 
-import { connectDB, disconnectDB } from './db.js';
-import { startLocalMongo, stopLocalMongo } from './localMongo.js';
-import { seed, DEMO_USERS } from './seed.js';
+import { connectDB, disconnectDB } from './config/db.js';
+import { startLocalMongo, stopLocalMongo } from './config/localMongo.js';
+import { seed, DEMO_USERS } from './seeders/seed.js';
 import { authorize, protect } from './middleware/auth.js';
-import { initSocket } from './socket.js';
+import { initSocket } from './services/socketService.js';
 import authRoutes from './routes/auth.js';
 import userRoutes from './routes/users.js';
 import wardRoutes from './routes/wards.js';

@@ -1,14 +1,14 @@
-import User from './models/User.js';
-import Ward from './models/Ward.js';
-import Vehicle from './models/Vehicle.js';
-import Collection, { computeTotals } from './models/Collection.js';
-import RecyclingPlant from './models/RecyclingPlant.js';
-import PlantLog from './models/PlantLog.js';
-import Landfill from './models/Landfill.js';
-import LandfillEntry from './models/LandfillEntry.js';
-import ServiceRequest from './models/ServiceRequest.js';
-import { SIM_EMAIL } from './services/simulation.js';
-import { DAY, utcDay, clamp } from './utils.js';
+import User from '../models/User.js';
+import Ward from '../models/Ward.js';
+import Vehicle from '../models/Vehicle.js';
+import Collection, { computeTotals } from '../models/Collection.js';
+import RecyclingPlant from '../models/RecyclingPlant.js';
+import PlantLog from '../models/PlantLog.js';
+import Landfill from '../models/Landfill.js';
+import LandfillEntry from '../models/LandfillEntry.js';
+import ServiceRequest from '../models/ServiceRequest.js';
+import { SIM_EMAIL } from '../services/simulation.js';
+import { DAY, utcDay, clamp } from '../utils/utils.js';
 
 const HISTORY_DAYS = 150;
 

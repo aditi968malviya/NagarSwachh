@@ -63,7 +63,7 @@ export default function Login() {
           <div className="logo-mark">
             <Leaf size={19} />
           </div>
-          <b style={{ color: '#fff', fontSize: 17 }}>NagarSwach</b>
+          <b style={{ color: '#fff', fontSize: 15 }}>NagarSwach</b>
         </div>
 
         <div>
@@ -80,7 +80,7 @@ export default function Login() {
           </div>
         </div>
 
-        <div style={{ fontSize: 12, color: 'var(--sidebar-muted)' }}>
+        <div style={{ fontSize: 11.5, color: 'var(--sidebar-muted)' }}>
           Municipal Corporation · Environmental Waste Management System
         </div>
       </section>
@@ -88,7 +88,7 @@ export default function Login() {
       <section className="auth-form-wrap">
         <form className="auth-form" onSubmit={submit}>
           <h2>{isLogin ? 'Sign in to NagarSwach' : 'Create citizen account'}</h2>
-          <p className="text-2" style={{ marginTop: 6, fontSize: 13.5 }}>
+          <p className="text-2" style={{ marginTop: 6, fontSize: 12.5 }}>
             {isLogin
               ? 'Select your role and enter your registered credentials.'
               : 'Report waste problems in your area and track municipal trucks.'}
@@ -120,8 +120,8 @@ export default function Login() {
                         color: isSelected ? 'var(--brand-strong)' : 'var(--text)',
                       }}
                     >
-                      <Icon size={18} />
-                      <b style={{ fontSize: 12 }}>{r.role}</b>
+                      <Icon size={16} />
+                      <b style={{ fontSize: 11.5 }}>{r.role}</b>
                     </button>
                   );
                 })}
@@ -202,7 +202,7 @@ export default function Login() {
               {isLogin ? `Sign In as ${selectedRole}` : 'Create Account'} <ArrowRight size={16} />
             </button>
 
-            <p className="text-2" style={{ textAlign: 'center', fontSize: 13.5 }}>
+            <p className="text-2" style={{ textAlign: 'center', fontSize: 12.5 }}>
               {isLogin ? 'Are you a resident citizen? ' : 'Already have an account? '}
               <button
                 type="button"
@@ -222,7 +222,7 @@ export default function Login() {
                 background: 'var(--surface-2)',
                 borderRadius: 'var(--radius-sm)',
                 border: '1px solid var(--border)',
-                fontSize: 12,
+                fontSize: 11.5,
                 color: 'var(--text-2)',
               }}
             >

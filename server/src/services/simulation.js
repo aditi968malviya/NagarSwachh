@@ -2,8 +2,8 @@ import Vehicle from '../models/Vehicle.js';
 import Ward from '../models/Ward.js';
 import User from '../models/User.js';
 import ServiceRequest, { ACTIVE_STATUS, REQUEST_TYPES } from '../models/ServiceRequest.js';
-import { httpError, DAY } from '../utils.js';
-import { broadcastLive, emitRequestEvent } from '../socket.js';
+import { httpError, DAY } from '../utils/utils.js';
+import { broadcastLive, emitRequestEvent } from './socketService.js';
 
 // City bounds and centre used for validation and vehicles without a depot.
 export const CITY = { minLat: 18.42, maxLat: 18.7, minLng: 73.72, maxLng: 74.05, center: { lat: 18.53, lng: 73.87 } };

@@ -200,7 +200,7 @@ export default function Segregation() {
                       <span className="swatch" style={{ background: colors[st.key] }} />
                       {st.label}
                     </div>
-                    <div style={{ fontSize: 19, fontWeight: 700 }} className="num">
+                    <div style={{ fontSize: 16, fontWeight: 700 }} className="num">
                       {fmtNum(s[st.key], 0)} t
                     </div>
                     <div className="cell-sub">{fmtPct(s.total ? (s[st.key] / s.total) * 100 : 0)}</div>

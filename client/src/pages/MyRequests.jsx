@@ -164,12 +164,12 @@ export default function MyRequests() {
                   </div>
                   {r.status !== 'Cancelled' && <Steps status={r.status} />}
                   {(r.description || r.landmark) && (
-                    <p className="text-2 mt-1" style={{ fontSize: 13.5 }}>
+                    <p className="text-2 mt-1" style={{ fontSize: 12.5 }}>
                       {r.description}
                       {r.landmark ? ` (${r.landmark})` : ''}
                     </p>
                   )}
-                  <div className="row-between mt-1" style={{ fontSize: 13 }}>
+                  <div className="row-between mt-1" style={{ fontSize: 12 }}>
                     <span className="text-2">
                       {r.status === 'Open' && 'All trucks are busy. One will be sent soon.'}
                       {r.status === 'Dispatched' && truck && (

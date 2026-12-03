@@ -47,14 +47,14 @@ export default function SupervisorDashboard() {
       <div className="toolbar">
         <div className="row" style={{ gap: 10, alignItems: 'center' }}>
           <UserCog size={20} style={{ color: 'var(--brand)' }} />
-          <span className="text-2" style={{ fontWeight: 650, fontSize: 15 }}>Supervisor Zonal Operations Desk</span>
+          <span className="text-2" style={{ fontWeight: 650, fontSize: 13.5 }}>Supervisor Zonal Operations Desk</span>
           <span className="cell-sub">· Assigned Wards Only</span>
           {connected && (
             <span
               className="row"
               style={{
                 gap: 6,
-                fontSize: 13,
+                fontSize: 11.5,
                 background: 'var(--brand-soft)',
                 color: 'var(--brand-strong)',
                 padding: '3px 10px',
@@ -138,24 +138,24 @@ function SupervisorDashboardBody({ data, user, days }) {
 
         <div className="hero-score" style={{ borderLeft: '1px solid rgba(255,255,255,0.14)', paddingLeft: 24 }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-            <div className="score-title" style={{ fontSize: 13, textTransform: 'uppercase', letterSpacing: 0.8 }}>
+            <div className="score-title" style={{ fontSize: 11.5, textTransform: 'uppercase', letterSpacing: 0.8 }}>
               Assigned Incidents
             </div>
             <div className="row" style={{ gap: 16 }}>
               <div>
-                <b style={{ color: '#F4FAF5', fontSize: 24, display: 'block' }}>{counts.pendingComplaints || 0}</b>
-                <span style={{ fontSize: 12, color: 'var(--brand-soft)' }}>Pending</span>
+                <b style={{ color: '#F4FAF5', fontSize: 20, display: 'block' }}>{counts.pendingComplaints || 0}</b>
+                <span style={{ fontSize: 11.5, color: 'var(--brand-soft)' }}>Pending</span>
               </div>
               <div>
-                <b style={{ color: '#86BFA0', fontSize: 24, display: 'block' }}>{counts.activeVehicles || 0}</b>
-                <span style={{ fontSize: 12, color: 'var(--brand-soft)' }}>On Duty</span>
+                <b style={{ color: '#86BFA0', fontSize: 20, display: 'block' }}>{counts.activeVehicles || 0}</b>
+                <span style={{ fontSize: 11.5, color: 'var(--brand-soft)' }}>On Duty</span>
               </div>
               <div>
-                <b style={{ color: '#F4FAF5', fontSize: 24, display: 'block' }}>{counts.assignedOperators || 0}</b>
-                <span style={{ fontSize: 12, color: 'var(--brand-soft)' }}>Operators</span>
+                <b style={{ color: '#F4FAF5', fontSize: 20, display: 'block' }}>{counts.assignedOperators || 0}</b>
+                <span style={{ fontSize: 11.5, color: 'var(--brand-soft)' }}>Operators</span>
               </div>
             </div>
-            <div style={{ color: '#C4DEC9', fontSize: 12.5 }}>Real-time field operations in your assigned wards.</div>
+            <div style={{ color: '#C4DEC9', fontSize: 11.5 }}>Real-time field operations in your assigned wards.</div>
           </div>
         </div>
       </section>
@@ -169,7 +169,7 @@ function SupervisorDashboardBody({ data, user, days }) {
             </span>
             <div>
               <div className="cell-sub" style={{ fontWeight: 600 }}>Total Assigned Users</div>
-              <div style={{ fontSize: 22, fontWeight: 700 }}>{counts.totalAssignedUsers || 0}</div>
+              <div style={{ fontSize: 18, fontWeight: 700 }}>{counts.totalAssignedUsers || 0}</div>
             </div>
           </div>
           <div className="cell-sub" style={{ marginTop: 8 }}>
@@ -184,7 +184,7 @@ function SupervisorDashboardBody({ data, user, days }) {
             </span>
             <div>
               <div className="cell-sub" style={{ fontWeight: 600 }}>Assigned Wards</div>
-              <div style={{ fontSize: 22, fontWeight: 700 }}>{counts.assignedWards || 0}</div>
+              <div style={{ fontSize: 18, fontWeight: 700 }}>{counts.assignedWards || 0}</div>
             </div>
           </div>
           <div className="cell-sub" style={{ marginTop: 8 }}>
@@ -199,7 +199,7 @@ function SupervisorDashboardBody({ data, user, days }) {
             </span>
             <div>
               <div className="cell-sub" style={{ fontWeight: 600 }}>Vehicles under Supervision</div>
-              <div style={{ fontSize: 22, fontWeight: 700 }}>{counts.assignedVehicles || 0}</div>
+              <div style={{ fontSize: 18, fontWeight: 700 }}>{counts.assignedVehicles || 0}</div>
             </div>
           </div>
           <div className="cell-sub" style={{ marginTop: 8 }}>
@@ -273,14 +273,14 @@ function SupervisorDashboardBody({ data, user, days }) {
                         <div className="cell-sub">{op.department || 'Sanitation'}</div>
                       </td>
                       <td>
-                        <div style={{ fontSize: 13 }}>{op.email}</div>
+                        <div style={{ fontSize: 12 }}>{op.email}</div>
                         <div className="cell-sub">{op.phone || '—'}</div>
                       </td>
                       <td><b>{fmtNum(op.totalTonnes, 1)}</b></td>
                       <td>{op.trips}</td>
                       <td>
                         <div style={{ minWidth: 90 }}>
-                          <span style={{ fontWeight: 600, fontSize: 12 }}>{fmtPct(op.segregationRate, 0)}</span>
+                          <span style={{ fontWeight: 600, fontSize: 11 }}>{fmtPct(op.segregationRate, 0)}</span>
                           <Progress value={op.segregationRate} tone={rateTone(op.segregationRate)} label="Operator segregation" />
                         </div>
                       </td>
@@ -333,7 +333,7 @@ function SupervisorDashboardBody({ data, user, days }) {
                         <td><b>{fmtNum(totalT, 1)}</b></td>
                         <td>
                           <div style={{ minWidth: 100 }}>
-                            <div className="row-between" style={{ fontSize: 12, marginBottom: 3 }}>
+                            <div className="row-between" style={{ fontSize: 11, marginBottom: 3 }}>
                               <b>{fmtPct(rate, 0)}</b>
                               <span className="cell-sub">{target}% target</span>
                             </div>

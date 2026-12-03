@@ -44,7 +44,7 @@
   --radius-sm: 9px;
   --shadow: 0 1px 3px rgba(38, 59, 48, 0.05), 0 4px 16px -4px rgba(38, 59, 48, 0.08);
   --shadow-lg: 0 18px 50px -12px rgba(30, 58, 43, 0.25);
-  --sidebar-w: 275px;
+  --sidebar-w: 248px;
 }
 
 :root[data-theme='dark'] {
@@ -86,8 +86,8 @@ body,
 body {
   margin: 0;
   font-family: var(--font);
-  font-size: 15.5px;
-  line-height: 1.55;
+  font-size: 13.5px;
+  line-height: 1.5;
   color: var(--text);
   background: radial-gradient(1100px 520px at 100% -8%, color-mix(in srgb, var(--brand) 8%, transparent), transparent 70%),
     radial-gradient(900px 480px at 20% -12%, color-mix(in srgb, var(--brand-strong) 5%, transparent), transparent 70%), var(--page);
@@ -170,13 +170,13 @@ button {
 .sidebar-brand {
   display: flex;
   align-items: center;
-  gap: 13px;
-  padding: 22px 20px 20px;
+  gap: 11px;
+  padding: 18px 18px 16px;
 }
 .logo-mark {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
   background: linear-gradient(135deg, #86BFA0, #347A57);
   display: grid;
   place-items: center;
@@ -187,38 +187,38 @@ button {
 .sidebar-brand strong {
   display: block;
   color: #fff;
-  font-size: 18px;
+  font-size: 15.5px;
   letter-spacing: -0.01em;
 }
 .sidebar-brand span {
-  font-size: 13px;
+  font-size: 11.5px;
   color: var(--sidebar-muted);
 }
 .sidebar nav {
   flex: 1;
   overflow-y: auto;
-  padding: 8px 14px 20px;
+  padding: 6px 12px 18px;
 }
 .nav-group {
-  margin-top: 20px;
+  margin-top: 16px;
 }
 .nav-label {
-  font-size: 12px;
+  font-size: 10.5px;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #B2D8C3;
-  padding: 0 12px 8px;
+  padding: 0 10px 6px;
 }
 .nav-link {
   display: flex;
   align-items: center;
-  gap: 13px;
-  padding: 11px 14px;
-  border-radius: 10px;
+  gap: 11px;
+  padding: 9px 12px;
+  border-radius: 9px;
   color: var(--sidebar-text);
   font-weight: 500;
-  font-size: 15px;
+  font-size: 13.5px;
   transition: background 0.15s, color 0.15s, transform 0.1s;
 }
 .nav-link:hover {
@@ -236,9 +236,9 @@ button {
   opacity: 0.95;
 }
 .sidebar-foot {
-  padding: 14px 16px 18px;
+  padding: 12px 16px 16px;
   border-top: 1px solid rgba(255, 255, 255, 0.07);
-  font-size: 12px;
+  font-size: 11.5px;
   color: var(--sidebar-muted);
 }
 .sidebar-foot .pill-live {
@@ -266,29 +266,29 @@ button {
   position: sticky;
   top: 0;
   z-index: 30;
-  height: 72px;
+  height: 60px;
   display: flex;
   align-items: center;
-  gap: 16px;
-  padding: 0 34px;
+  gap: 14px;
+  padding: 0 28px;
   background: color-mix(in srgb, var(--page) 82%, transparent);
   backdrop-filter: saturate(1.4) blur(10px);
   border-bottom: 1px solid var(--border);
 }
 .topbar-title {
   font-weight: 700;
-  font-size: 20px;
+  font-size: 16px;
   letter-spacing: -0.01em;
 }
 .crumb {
   color: var(--text-muted);
-  font-size: 14px;
+  font-size: 12.5px;
 }
 .topbar-spacer {
   flex: 1;
 }
 .content {
-  padding: 30px 36px 60px;
+  padding: 24px 28px 48px;
   max-width: 1680px;
   width: 100%;
   margin: 0 auto;
@@ -376,23 +376,23 @@ button {
   display: flex;
   align-items: flex-end;
   justify-content: space-between;
-  gap: 18px;
+  gap: 16px;
   flex-wrap: wrap;
-  margin-bottom: 26px;
+  margin-bottom: 20px;
 }
 .page-head h1 {
-  font-size: 28px;
-  font-weight: 750;
+  font-size: 22px;
+  font-weight: 700;
   letter-spacing: -0.02em;
 }
 .page-head p {
   color: var(--text-2);
-  font-size: 15px;
-  margin-top: 5px;
+  font-size: 13px;
+  margin-top: 3px;
 }
 .page-actions {
   display: flex;
-  gap: 12px;
+  gap: 10px;
   align-items: center;
   flex-wrap: wrap;
 }
@@ -402,15 +402,15 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 9px;
-  height: 42px;
-  padding: 0 18px;
-  border-radius: 11px;
+  gap: 7px;
+  height: 36px;
+  padding: 0 14px;
+  border-radius: 9px;
   border: 1px solid var(--border-strong);
   background: var(--surface);
   color: var(--text);
   font-weight: 550;
-  font-size: 14.5px;
+  font-size: 13px;
   cursor: pointer;
   white-space: nowrap;
   transition: background 0.15s, border-color 0.15s, transform 0.05s, box-shadow 0.15s;
@@ -454,17 +454,17 @@ button {
   background: transparent;
 }
 .btn-sm {
-  height: 36px;
-  padding: 0 14px;
-  font-size: 13.5px;
-  border-radius: 9px;
+  height: 30px;
+  padding: 0 11px;
+  font-size: 12px;
+  border-radius: 8px;
 }
 .icon-btn {
-  width: 38px;
-  height: 38px;
+  width: 34px;
+  height: 34px;
   display: inline-grid;
   place-items: center;
-  border-radius: 10px;
+  border-radius: 9px;
   border: 1px solid transparent;
   background: transparent;
   color: var(--text-2);
@@ -481,8 +481,8 @@ button {
 .icon-btn.bordered {
   border-color: var(--border);
   background: var(--surface);
-  width: 40px;
-  height: 40px;
+  width: 36px;
+  height: 36px;
 }
 
 /* ============ Cards & grids ============ */
@@ -493,31 +493,31 @@ button {
   box-shadow: var(--shadow);
 }
 .card-pad {
-  padding: 24px;
+  padding: 18px 20px;
 }
 .card-head {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 14px;
-  padding: 22px 24px 0;
+  gap: 12px;
+  padding: 18px 20px 0;
 }
 .card-head h3 {
-  font-size: 17px;
+  font-size: 14.5px;
   font-weight: 700;
   letter-spacing: -0.01em;
 }
 .card-head p {
   color: var(--text-muted);
-  font-size: 13.5px;
-  margin-top: 3px;
+  font-size: 12px;
+  margin-top: 2px;
 }
 .card-body {
-  padding: 20px 24px 24px;
+  padding: 16px 20px 20px;
 }
 .grid {
   display: grid;
-  gap: 22px;
+  gap: 18px;
 }
 .grid-4 {
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -565,10 +565,10 @@ button {
 
 /* ============ Stat cards ============ */
 .stat {
-  padding: 22px 22px 20px;
+  padding: 18px 18px 16px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
   position: relative;
 }
 .stat-top {
@@ -579,25 +579,25 @@ button {
 .stat-label {
   color: var(--text-2);
   font-weight: 600;
-  font-size: 14.5px;
+  font-size: 12.5px;
 }
 .stat-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
   display: grid;
   place-items: center;
   background: var(--brand-soft);
   color: var(--brand);
 }
 .stat-value {
-  font-size: 32px;
-  font-weight: 750;
+  font-size: 24px;
+  font-weight: 700;
   letter-spacing: -0.025em;
   line-height: 1.1;
 }
 .stat-value small {
-  font-size: 15px;
+  font-size: 12.5px;
   font-weight: 500;
   color: var(--text-muted);
   margin-left: 4px;
@@ -607,7 +607,7 @@ button {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 13.5px;
+  font-size: 12px;
   color: var(--text-muted);
   flex-wrap: wrap;
 }
@@ -616,8 +616,8 @@ button {
   align-items: center;
   gap: 4px;
   font-weight: 600;
-  font-size: 13px;
-  padding: 3px 9px;
+  font-size: 11.5px;
+  padding: 2px 8px;
   border-radius: 999px;
 }
 .delta.up {
@@ -633,16 +633,16 @@ button {
   background: var(--surface-2);
 }
 .mini-stat {
-  padding: 16px 18px;
+  padding: 14px 16px;
 }
 .mini-stat .label {
-  font-size: 13px;
+  font-size: 11.5px;
   color: var(--text-muted);
   font-weight: 600;
 }
 .mini-stat .value {
-  font-size: 24px;
-  font-weight: 750;
+  font-size: 19px;
+  font-weight: 700;
   letter-spacing: -0.02em;
   margin-top: 3px;
 }
@@ -658,11 +658,11 @@ button {
 .badge {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  height: 27px;
-  padding: 0 11px;
+  gap: 6px;
+  height: 23px;
+  padding: 0 9px;
   border-radius: 999px;
-  font-size: 13px;
+  font-size: 11.5px;
   font-weight: 600;
   background: var(--surface-2);
   color: var(--text-2);
@@ -732,8 +732,8 @@ button {
   gap: 6px;
 }
 .chip {
-  font-size: 11.5px;
-  padding: 3px 9px;
+  font-size: 11px;
+  padding: 2px 8px;
   border-radius: 999px;
   background: var(--surface-2);
   color: var(--text-2);
@@ -788,12 +788,13 @@ button {
 }
 .meter-name {
   font-weight: 550;
+  font-size: 13px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 .meter-sub {
-  font-size: 12px;
+  font-size: 11.5px;
   color: var(--text-muted);
 }
 .stacked-bar {
@@ -815,8 +816,8 @@ button {
 .legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 16px;
-  font-size: 12.5px;
+  gap: 6px 14px;
+  font-size: 11.5px;
   color: var(--text-2);
 }
 .legend-item {
@@ -844,13 +845,13 @@ button {
   line-height: 1.1;
 }
 .gauge-label b {
-  font-size: 18px;
+  font-size: 15px;
   font-weight: 700;
   letter-spacing: -0.02em;
 }
 .gauge-label small {
   display: block;
-  font-size: 10.5px;
+  font-size: 10px;
   color: var(--text-muted);
   font-weight: 500;
 }
@@ -859,30 +860,30 @@ button {
 .field {
   display: flex;
   flex-direction: column;
-  gap: 7px;
+  gap: 6px;
   min-width: 0;
 }
 .field > span {
-  font-size: 14px;
+  font-size: 12.5px;
   font-weight: 600;
   color: var(--text-2);
 }
 .field .hint {
-  font-size: 12.5px;
+  font-size: 11.5px;
   color: var(--text-muted);
 }
 .input,
 .select,
 .textarea {
-  height: 44px;
+  height: 38px;
   width: 100%;
-  padding: 0 14px;
-  border-radius: 10px;
+  padding: 0 12px;
+  border-radius: 9px;
   border: 1px solid var(--border-strong);
   background: var(--surface);
   color: var(--text);
   font: inherit;
-  font-size: 15px;
+  font-size: 13.5px;
   transition: border-color 0.15s, box-shadow 0.15s;
 }
 .textarea {
@@ -992,9 +993,9 @@ button {
 .segmented button {
   border: 0;
   background: transparent;
-  padding: 6px 12px;
+  padding: 5px 10px;
   border-radius: 7px;
-  font-size: 12.5px;
+  font-size: 12px;
   font-weight: 550;
   color: var(--text-2);
   cursor: pointer;
@@ -1019,30 +1020,30 @@ button {
 .table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 14.5px;
+  font-size: 13px;
 }
 .table th {
   text-align: left;
-  font-size: 12.5px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--text-muted);
-  padding: 13px 16px;
+  padding: 10px 14px;
   border-bottom: 1px solid var(--border);
   background: var(--surface-2);
   white-space: nowrap;
 }
 .table th:first-child {
-  padding-left: 24px;
+  padding-left: 20px;
 }
 .table td {
-  padding: 14px 16px;
+  padding: 11px 14px;
   border-bottom: 1px solid var(--border);
   vertical-align: middle;
 }
 .table td:first-child {
-  padding-left: 24px;
+  padding-left: 20px;
 }
 .table tbody tr {
   transition: background 0.12s;
@@ -1063,22 +1064,22 @@ button {
   width: 1%;
 }
 .cell-main {
-  font-weight: 650;
-  font-size: 15px;
+  font-weight: 600;
+  font-size: 13.5px;
 }
 .cell-sub {
-  font-size: 13px;
+  font-size: 11.5px;
   color: var(--text-muted);
 }
 .table-foot {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
-  padding: 14px 24px;
+  gap: 12px;
+  padding: 12px 20px;
   border-top: 1px solid var(--border);
   color: var(--text-muted);
-  font-size: 13.5px;
+  font-size: 12px;
   flex-wrap: wrap;
 }
 .pager {
@@ -1096,7 +1097,8 @@ button {
 .tab {
   border: 0;
   background: none;
-  padding: 12px 12px;
+  padding: 10px 12px;
+  font-size: 13px;
   font-weight: 550;
   color: var(--text-muted);
   cursor: pointer;
@@ -1126,13 +1128,13 @@ button {
   gap: 10px;
 }
 .entity-card .ec-code {
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--text-muted);
   letter-spacing: 0.04em;
 }
 .entity-card h3 {
-  font-size: 15.5px;
+  font-size: 14px;
   font-weight: 650;
   letter-spacing: -0.01em;
   margin-top: 2px;
@@ -1157,11 +1159,12 @@ button {
   min-width: 0;
 }
 .kv dt {
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--text-muted);
 }
 .kv dd {
   margin: 1px 0 0;
+  font-size: 13px;
   font-weight: 650;
   font-variant-numeric: tabular-nums;
   overflow: hidden;
@@ -1171,8 +1174,8 @@ button {
 .info-list {
   display: grid;
   grid-template-columns: auto 1fr;
-  gap: 10px 18px;
-  font-size: 13.5px;
+  gap: 8px 16px;
+  font-size: 12.5px;
 }
 .info-list dt {
   color: var(--text-muted);
@@ -1219,10 +1222,10 @@ button {
 .alert-item b {
   font-weight: 600;
   display: block;
-  font-size: 13.5px;
+  font-size: 12.5px;
 }
 .alert-item p {
-  font-size: 12.5px;
+  font-size: 11.5px;
   color: var(--text-2);
   margin-top: 2px;
 }
@@ -1243,9 +1246,9 @@ button {
   border: 1px solid var(--border-strong);
   border-radius: 10px;
   box-shadow: var(--shadow-lg);
-  padding: 10px 12px;
-  font-size: 12.5px;
-  min-width: 170px;
+  padding: 8px 11px;
+  font-size: 11.5px;
+  min-width: 160px;
 }
 .chart-tip .tip-title {
   font-weight: 650;
@@ -1270,7 +1273,7 @@ button {
   padding-top: 5px;
 }
 .recharts-cartesian-axis-tick-value {
-  font-size: 11.5px;
+  font-size: 11px;
 }
 .recharts-surface:focus,
 .recharts-wrapper:focus,
@@ -1317,12 +1320,12 @@ button {
   border-bottom: 1px solid var(--border);
 }
 .modal-head h3 {
-  font-size: 16.5px;
+  font-size: 14.5px;
   font-weight: 650;
 }
 .modal-head p {
   color: var(--text-muted);
-  font-size: 12.5px;
+  font-size: 12px;
   margin-top: 2px;
 }
 .modal-body {
@@ -1399,8 +1402,11 @@ button {
 .empty b {
   display: block;
   color: var(--text);
-  font-size: 14.5px;
+  font-size: 13.5px;
   margin-bottom: 4px;
+}
+.empty p {
+  font-size: 12.5px;
 }
 .error-box {
   padding: 14px 16px;
@@ -1443,33 +1449,33 @@ button {
   z-index: 1;
 }
 .auth-hero h1 {
-  font-size: 38px;
-  line-height: 1.12;
-  letter-spacing: -0.03em;
+  font-size: 30px;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
   color: #fff;
-  max-width: 520px;
+  max-width: 480px;
 }
 .auth-hero h1 em {
   font-style: normal;
   color: #86BFA0;
 }
 .auth-hero .lead {
-  margin-top: 16px;
-  max-width: 470px;
+  margin-top: 14px;
+  max-width: 450px;
   color: #E8F5EC;
-  font-size: 15px;
+  font-size: 13.5px;
 }
 .hero-features {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 12px;
-  margin-top: 34px;
-  max-width: 540px;
+  margin-top: 30px;
+  max-width: 520px;
 }
 .hero-feature {
   display: flex;
   gap: 12px;
-  padding: 14px;
+  padding: 12px 14px;
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.05);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -1482,10 +1488,10 @@ button {
 .hero-feature b {
   display: block;
   color: #fff;
-  font-size: 13.5px;
+  font-size: 12.5px;
 }
 .hero-feature span {
-  font-size: 12.5px;
+  font-size: 11.5px;
   color: #95BCA6;
 }
 .auth-form-wrap {
@@ -1499,7 +1505,7 @@ button {
   max-width: 380px;
 }
 .auth-form h2 {
-  font-size: 24px;
+  font-size: 20px;
   letter-spacing: -0.02em;
 }
 .link-btn {
@@ -1700,12 +1706,12 @@ button {
 .page-title {
   display: flex;
   align-items: center;
-  gap: 16px;
+  gap: 13px;
 }
 .page-icon {
-  width: 54px;
-  height: 54px;
-  border-radius: 15px;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
   display: grid;
   place-items: center;
   flex: none;
@@ -1714,12 +1720,12 @@ button {
   box-shadow: 0 8px 20px -10px rgba(52, 122, 87, 0.5), inset 0 0 0 1px rgba(255, 255, 255, 0.2);
 }
 .page-eyebrow {
-  font-size: 12.5px;
+  font-size: 11px;
   font-weight: 650;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--brand-strong);
-  margin-bottom: 3px;
+  margin-bottom: 2px;
 }
 
 /* ============ Sidebar v2 ============ */
@@ -1762,21 +1768,21 @@ button {
 .sidebar-user {
   display: flex;
   align-items: center;
-  gap: 12px;
-  margin: 0 14px 18px;
-  padding: 14px;
-  border-radius: 14px;
+  gap: 10px;
+  margin: 0 12px 14px;
+  padding: 11px 12px;
+  border-radius: 12px;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.08);
 }
 .sidebar-user .avatar {
-  width: 42px;
-  height: 42px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   display: grid;
   place-items: center;
   font-weight: 700;
-  font-size: 15px;
+  font-size: 13px;
   background: linear-gradient(135deg, #86BFA0, #347A57);
   color: #fff;
   flex: none;
@@ -1790,7 +1796,7 @@ button {
 .sidebar-user .who b {
   display: block;
   color: #fff;
-  font-size: 14.5px;
+  font-size: 13px;
   font-weight: 650;
   white-space: nowrap;
   overflow: hidden;
@@ -1798,7 +1804,7 @@ button {
 }
 .sidebar-user .who small {
   color: var(--sidebar-muted);
-  font-size: 12.5px;
+  font-size: 11.5px;
   text-transform: capitalize;
 }
 .sidebar-user .icon-btn {
@@ -1849,15 +1855,15 @@ button {
 .search-trigger {
   display: flex;
   align-items: center;
-  gap: 12px;
-  height: 44px;
-  min-width: 310px;
-  padding: 0 14px;
-  border-radius: 12px;
+  gap: 10px;
+  height: 36px;
+  min-width: 260px;
+  padding: 0 12px;
+  border-radius: 10px;
   border: 1px solid var(--border);
   background: var(--surface);
   color: var(--text-muted);
-  font-size: 14.5px;
+  font-size: 13px;
   cursor: pointer;
   transition: border-color 0.15s, box-shadow 0.15s;
 }
@@ -1872,9 +1878,9 @@ button {
 }
 .kbd {
   font-family: var(--font);
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 600;
-  padding: 3px 8px;
+  padding: 2px 7px;
   border-radius: 6px;
   background: var(--surface-2);
   border: 1px solid var(--border-strong);
@@ -1956,13 +1962,13 @@ button {
 }
 .cmdk-input input {
   flex: 1;
-  height: 56px;
+  height: 48px;
   border: 0;
   outline: none;
   background: transparent;
   color: var(--text);
   font: inherit;
-  font-size: 15.5px;
+  font-size: 14px;
 }
 .cmdk-list {
   max-height: 380px;
@@ -1970,7 +1976,7 @@ button {
   padding: 8px;
 }
 .cmdk-group {
-  font-size: 11px;
+  font-size: 10.5px;
   font-weight: 650;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -1986,6 +1992,7 @@ button {
   border: 0;
   border-radius: 10px;
   background: none;
+  font-size: 13px;
   text-align: left;
   cursor: pointer;
 }
@@ -2037,12 +2044,12 @@ button {
 .hero {
   position: relative;
   overflow: hidden;
-  border-radius: 20px;
-  padding: 28px 30px;
+  border-radius: 18px;
+  padding: 24px 26px;
   color: #E8F5EC;
   display: grid;
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-  gap: 28px;
+  gap: 24px;
   align-items: center;
   background: radial-gradient(700px 300px at 0% 0%, #347A57 0%, transparent 60%),
     radial-gradient(600px 320px at 100% 120%, #5A9B72 0%, transparent 60%), #1E3A2B;
@@ -2065,26 +2072,26 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 550;
   color: #86BFA0;
-  padding: 5px 11px;
+  padding: 4px 10px;
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.07);
   border: 1px solid rgba(255, 255, 255, 0.1);
 }
 .hero h1 {
-  font-size: 30px;
-  font-weight: 800;
-  letter-spacing: -0.03em;
+  font-size: 24px;
+  font-weight: 750;
+  letter-spacing: -0.025em;
   color: #fff;
-  margin-top: 14px;
+  margin-top: 10px;
 }
 .hero p {
   color: #C4DEC9;
-  font-size: 14.5px;
-  margin-top: 8px;
-  max-width: 560px;
+  font-size: 13px;
+  margin-top: 6px;
+  max-width: 540px;
 }
 .hero p b {
   color: #fff;
@@ -2125,7 +2132,7 @@ button {
 }
 .hero-score .gauge-label b {
   color: #fff;
-  font-size: 24px;
+  font-size: 20px;
   font-family: var(--font-display);
 }
 .hero-score .gauge-label small {
@@ -2138,7 +2145,7 @@ button {
   min-width: 0;
 }
 .score-line .row-between {
-  font-size: 12.5px;
+  font-size: 12px;
   color: #d0c4f0;
 }
 .score-line .row-between b {
@@ -2159,7 +2166,7 @@ button {
   background: var(--brand);
 }
 .score-title {
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -2199,11 +2206,11 @@ button {
 }
 .flow-head .meta b {
   display: block;
-  font-size: 13.5px;
+  font-size: 12.5px;
 }
 .flow-head .meta small {
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 11.5px;
 }
 .flow-val {
   text-align: right;
@@ -2212,11 +2219,11 @@ button {
 .flow-val b {
   display: block;
   font-family: var(--font-display);
-  font-size: 15px;
+  font-size: 13.5px;
 }
 .flow-val small {
   color: var(--text-muted);
-  font-size: 12px;
+  font-size: 11.5px;
 }
 .flow-bar {
   margin: 8px 0 0 42px;
@@ -2273,13 +2280,13 @@ button {
 }
 .map-wrap .leaflet-tooltip {
   font-family: var(--font);
-  font-size: 13.5px;
+  font-size: 12px;
   border-radius: 9px;
   border: 1px solid var(--border-strong);
   background: var(--surface);
   color: var(--text);
   box-shadow: var(--shadow-lg);
-  padding: 8px 12px;
+  padding: 7px 10px;
   line-height: 1.4;
 }
 .map-wrap .leaflet-tooltip-top::before {
@@ -2434,9 +2441,9 @@ button {
 .map-legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 24px;
-  padding: 14px 4px 0;
-  font-size: 14px;
+  gap: 8px 20px;
+  padding: 12px 4px 0;
+  font-size: 12.5px;
   font-weight: 500;
   color: var(--text-2);
 }
@@ -2518,7 +2525,7 @@ button {
 }
 .side-item .meta b {
   display: block;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 650;
   white-space: nowrap;
   overflow: hidden;
@@ -2526,7 +2533,7 @@ button {
 }
 .side-item .meta small {
   color: var(--text-muted);
-  font-size: 12.5px;
+  font-size: 11.5px;
 }
 .switch {
   position: relative;
@@ -2579,7 +2586,7 @@ button {
 .step {
   position: relative;
   text-align: center;
-  font-size: 11.5px;
+  font-size: 11px;
   color: var(--text-muted);
   font-weight: 550;
 }
@@ -2650,13 +2657,13 @@ button {
   display: flex;
   align-items: center;
   gap: 8px;
-  padding: 10px 12px;
-  border-radius: 10px;
+  padding: 9px 11px;
+  border-radius: 9px;
   border: 1px solid var(--border-strong);
   background: var(--surface);
   cursor: pointer;
   font-weight: 550;
-  font-size: 13px;
+  font-size: 12px;
   text-align: left;
 }
 .type-opt.on {
@@ -2725,10 +2732,10 @@ button {
   }
   .hero {
     grid-template-columns: minmax(0, 1fr);
-    padding: 24px 20px;
+    padding: 20px 18px;
   }
   .hero h1 {
-    font-size: 25px;
+    font-size: 21px;
   }
   .grid-3,
   .grid-2 {
@@ -2738,10 +2745,10 @@ button {
     grid-template-columns: minmax(0, 1fr);
   }
   .auth-hero {
-    padding: 32px 24px;
+    padding: 28px 20px;
   }
   .auth-hero h1 {
-    font-size: 28px;
+    font-size: 24px;
   }
   .hero-features {
     display: none;

@@ -47,7 +47,7 @@ export default function AdminDashboard() {
       <div className="toolbar">
         <div className="row" style={{ gap: 10, alignItems: 'center' }}>
           <ShieldCheck size={20} style={{ color: 'var(--brand)' }} />
-          <span className="text-2" style={{ fontWeight: 650, fontSize: 15 }}>Executive Administration Overview</span>
+          <span className="text-2" style={{ fontWeight: 650, fontSize: 13.5 }}>Executive Administration Overview</span>
           <span className="cell-sub">· Last {days} days</span>
         </div>
         <div className="row" style={{ gap: 10 }}>
@@ -129,10 +129,10 @@ function AdminDashboardBody({ data, days }) {
           />
           <div className="score-lines">
             <div className="score-title">City Segregation</div>
-            <div style={{ color: '#fff', fontSize: 15, fontWeight: 600 }}>
+            <div style={{ color: '#fff', fontSize: 13.5, fontWeight: 600 }}>
               {onTarget ? 'Meeting National Goal' : `${fmtNum(80 - kpis.segregationRate, 1)}% under target`}
             </div>
-            <div style={{ color: '#C4DEC9', fontSize: 13 }}>Standard threshold is 80% segregated at source.</div>
+            <div style={{ color: '#C4DEC9', fontSize: 12 }}>Standard threshold is 80% segregated at source.</div>
           </div>
         </div>
       </section>
@@ -212,8 +212,8 @@ function AdminDashboardBody({ data, days }) {
             <span className="label" style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
               <Scale size={14} style={{ color: 'var(--brand-strong)' }} /> Total Waste Collected
             </span>
-            <div className="value" style={{ color: 'var(--brand-strong)', fontSize: 24 }}>
-              {fmtNum(kpis.totalCollected, 1)} <span style={{ fontSize: 16, fontWeight: 500 }}>tonnes</span>
+            <div className="value" style={{ color: 'var(--brand-strong)', fontSize: 20 }}>
+              {fmtNum(kpis.totalCollected, 1)} <span style={{ fontSize: 13, fontWeight: 500 }}>tonnes</span>
             </div>
             <span className="foot">Overall municipal collection across all wards</span>
           </div>
@@ -228,7 +228,7 @@ function AdminDashboardBody({ data, days }) {
           </span>
           <div>
             <div className="cell-sub" style={{ fontWeight: 600, color: 'var(--brand-strong)' }}>CO₂ Emissions Prevented</div>
-            <div style={{ fontSize: 22, fontWeight: 700, margin: '2px 0' }}>{fmtNum(co2AvoidedTonnes, 0)} <span style={{ fontSize: 14, fontWeight: 500 }}>t CO₂e</span></div>
+            <div style={{ fontSize: 18, fontWeight: 700, margin: '2px 0' }}>{fmtNum(co2AvoidedTonnes, 0)} <span style={{ fontSize: 12, fontWeight: 500 }}>t CO₂e</span></div>
             <div className="cell-sub">Equivalent to planting ~{fmtNum(co2AvoidedTonnes * 16, 0)} trees</div>
           </div>
         </div>
@@ -239,7 +239,7 @@ function AdminDashboardBody({ data, days }) {
           </span>
           <div>
             <div className="cell-sub" style={{ fontWeight: 600, color: 'var(--brand-strong)' }}>Landfill Volume Saved</div>
-            <div style={{ fontSize: 22, fontWeight: 700, margin: '2px 0' }}>{fmtNum(landfillVolumeSavedM3, 0)} <span style={{ fontSize: 14, fontWeight: 500 }}>m³</span></div>
+            <div style={{ fontSize: 18, fontWeight: 700, margin: '2px 0' }}>{fmtNum(landfillVolumeSavedM3, 0)} <span style={{ fontSize: 12, fontWeight: 500 }}>m³</span></div>
             <div className="cell-sub">Through material recovery & composting</div>
           </div>
         </div>
@@ -250,7 +250,7 @@ function AdminDashboardBody({ data, days }) {
           </span>
           <div>
             <div className="cell-sub" style={{ fontWeight: 600, color: 'var(--brand-strong)' }}>Diversion Rate</div>
-            <div style={{ fontSize: 22, fontWeight: 700, margin: '2px 0' }}>{fmtNum(kpis.diversionRate, 1)}%</div>
+            <div style={{ fontSize: 18, fontWeight: 700, margin: '2px 0' }}>{fmtNum(kpis.diversionRate, 1)}%</div>
             <div className="cell-sub">Waste diverted away from open dumping</div>
           </div>
         </div>

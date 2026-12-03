@@ -90,7 +90,7 @@ export default function LiveMapPage() {
         title="Live Map" 
         subtitle="Trucks and citizen requests in real time. The nearest free truck is sent automatically."
       >
-        <span className="row" style={{ gap: 8, fontSize: 14, background: 'var(--surface-2)', padding: '7px 16px', borderRadius: 24, border: '1px solid var(--border)' }}>
+        <span className="row" style={{ gap: 8, fontSize: 12.5, background: 'var(--surface-2)', padding: '6px 14px', borderRadius: 24, border: '1px solid var(--border)' }}>
           <span className="state-dot" style={{ background: connected ? 'var(--good)' : 'var(--warning)', width: 8, height: 8, boxShadow: connected ? '0 0 8px var(--good)' : 'none' }} />
           <b>{connected ? 'WebSocket Live' : 'HTTP Polling'}</b>
         </span>
@@ -108,13 +108,13 @@ export default function LiveMapPage() {
           {canControl && sim && (
             <Card title="Simulation">
               <div className="row" style={{ gap: 12 }}>
-                <button className={`btn ${sim.running ? '' : 'btn-primary'}`} style={{ flex: 1, height: 44, fontSize: 15 }} disabled={busy} onClick={() => control({ running: !sim.running })}>
-                  {sim.running ? <Pause size={18} /> : <Play size={18} />}
+                <button className={`btn ${sim.running ? '' : 'btn-primary'}`} style={{ flex: 1, height: 38, fontSize: 13 }} disabled={busy} onClick={() => control({ running: !sim.running })}>
+                  {sim.running ? <Pause size={16} /> : <Play size={16} />}
                   {sim.running ? 'Pause' : 'Play'}
                 </button>
-                <div className="segmented" role="group" aria-label="Speed" style={{ padding: 4 }}>
+                <div className="segmented" role="group" aria-label="Speed" style={{ padding: 3 }}>
                   {sim.speeds.map((s) => (
-                    <button key={s} className={sim.speed === s ? 'on' : ''} style={{ padding: '8px 14px', fontSize: 13.5 }} onClick={() => control({ speed: s })} disabled={busy}>
+                    <button key={s} className={sim.speed === s ? 'on' : ''} style={{ padding: '6px 12px', fontSize: 12 }} onClick={() => control({ speed: s })} disabled={busy}>
                       {s}×
                     </button>
                   ))}
@@ -122,16 +122,16 @@ export default function LiveMapPage() {
               </div>
               <label className="row-between mt-2" style={{ cursor: 'pointer', padding: '6px 0' }}>
                 <span>
-                  <b style={{ display: 'block', fontSize: 15 }}>Random requests</b>
-                  <span className="cell-sub" style={{ fontSize: 13 }}>Citizens report a new problem every few seconds</span>
+                  <b style={{ display: 'block', fontSize: 13.5 }}>Random requests</b>
+                  <span className="cell-sub" style={{ fontSize: 11.5 }}>Citizens report a new problem every few seconds</span>
                 </span>
                 <span className="switch">
                   <input type="checkbox" checked={sim.autoRequests} onChange={(e) => control({ autoRequests: e.target.checked })} disabled={busy} />
                   <span />
                 </span>
               </label>
-              <button className="btn mt-2" style={{ width: '100%', height: 44, fontSize: 14.5 }} onClick={addRandom} disabled={busy}>
-                <Plus size={18} /> Add one request now
+              <button className="btn mt-2" style={{ width: '100%', height: 38, fontSize: 13 }} onClick={addRandom} disabled={busy}>
+                <Plus size={16} /> Add one request now
               </button>
             </Card>
           )}
@@ -140,11 +140,11 @@ export default function LiveMapPage() {
             <div className="grid" style={{ gridTemplateColumns: '1fr 1fr', gap: 14 }}>
               {STATE_ORDER.map((s) => (
                 <div key={s} className="row" style={{ gap: 10 }}>
-                  <span className="state-dot" style={{ background: `var(--tr-${s})`, width: 12, height: 12 }} />
-                  <span className="text-2" style={{ flex: 1, fontSize: 14.5, fontWeight: 500 }}>
+                  <span className="state-dot" style={{ background: `var(--tr-${s})`, width: 10, height: 10 }} />
+                  <span className="text-2" style={{ flex: 1, fontSize: 13, fontWeight: 500 }}>
                     {TRUCK_STATE[s]}
                   </span>
-                  <b className="num" style={{ fontSize: 20 }}>{counts[s]}</b>
+                  <b className="num" style={{ fontSize: 17 }}>{counts[s]}</b>
                 </div>
               ))}
             </div>
@@ -157,12 +157,12 @@ export default function LiveMapPage() {
               <div className="side-list">
                 {list.map((r) => (
                   <button key={r._id} className={`side-item ${selected === r._id ? 'on' : ''}`} onClick={() => select(r)}>
-                    <span className="state-dot" style={{ background: `var(--st-${{ Open: 'open', Dispatched: 'dispatched', 'In progress': 'progress', Resolved: 'done' }[r.status]})`, width: 11, height: 11 }} />
+                    <span className="state-dot" style={{ background: `var(--st-${{ Open: 'open', Dispatched: 'dispatched', 'In progress': 'progress', Resolved: 'done' }[r.status]})`, width: 10, height: 10 }} />
                     <span className="meta">
-                      <b style={{ fontSize: 14.5 }}>
+                      <b style={{ fontSize: 13 }}>
                         {r.type} · {r.ward?.name || '—'}
                       </b>
-                      <small style={{ fontSize: 13 }}>
+                      <small style={{ fontSize: 11.5 }}>
                         {r.code} · {timeAgo(r.reportedAt)}
                         {r.vehicle ? ` · ${r.vehicle.registrationNo}` : ''}
                       </small>

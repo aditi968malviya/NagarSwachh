@@ -55,7 +55,7 @@ export default function CitizenDashboard() {
           <section className="hero">
             <div>
               <div className="row" style={{ gap: 8, alignItems: 'center', marginBottom: 6 }}>
-                <span style={{ background: 'rgba(255,255,255,0.2)', padding: '3px 10px', borderRadius: 20, fontSize: 12, fontWeight: 600, color: '#ecfdf5' }}>
+                <span style={{ background: 'rgba(255,255,255,0.2)', padding: '3px 10px', borderRadius: 20, fontSize: 11, fontWeight: 600, color: '#ecfdf5' }}>
                   NagarSwach Resident Pass
                 </span>
               </div>
@@ -77,9 +77,9 @@ export default function CitizenDashboard() {
 
             <div className="hero-score" style={{ borderLeft: '1px solid rgba(255,255,255,0.18)', paddingLeft: 24 }}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 6, alignItems: 'center', textAlign: 'center' }}>
-                <Award size={36} style={{ color: '#fef08a' }} />
-                <b style={{ color: '#fff', fontSize: 18 }}>Neighborhood Eco-Guardian</b>
-                <span style={{ fontSize: 13, color: '#a7f3d0' }}>
+                <Award size={32} style={{ color: '#fef08a' }} />
+                <b style={{ color: '#fff', fontSize: 15 }}>Neighborhood Eco-Guardian</b>
+                <span style={{ fontSize: 12, color: '#a7f3d0' }}>
                   {resolved.length} issues resolved through your reports
                 </span>
               </div>
@@ -128,7 +128,7 @@ export default function CitizenDashboard() {
                           <Truck size={18} />
                         </span>
                         <div>
-                          <b style={{ fontSize: 15 }}>{r.type} · {r.code}</b>
+                          <b style={{ fontSize: 13.5 }}>{r.type} · {r.code}</b>
                           <div className="cell-sub">{r.landmark || r.ward?.name || 'Marked location'} · Reported {timeAgo(r.reportedAt)}</div>
                         </div>
                       </div>
@@ -137,7 +137,7 @@ export default function CitizenDashboard() {
                       </Badge>
                     </div>
 
-                    <div className="row-between mt-2 pt-2" style={{ borderTop: '1px solid var(--border)', fontSize: 13 }}>
+                    <div className="row-between mt-2 pt-2" style={{ borderTop: '1px solid var(--border)', fontSize: 12 }}>
                       <span>
                         {r.vehicle ? (
                           <span className="row" style={{ gap: 6, color: 'var(--brand)' }}>
@@ -169,7 +169,7 @@ export default function CitizenDashboard() {
                   <span style={{ width: 14, height: 14, borderRadius: '50%', background: '#10b981' }} />
                   <b style={{ color: '#047857' }}>Green Bin: Wet Waste</b>
                 </div>
-                <div className="cell-sub" style={{ fontSize: 13, lineHeight: 1.5 }}>
+                <div className="cell-sub" style={{ fontSize: 12, lineHeight: 1.5 }}>
                   <b>What goes here:</b>
                   <ul style={{ paddingLeft: 18, marginTop: 4 }}>
                     <li>Kitchen & fruit scraps</li>
@@ -177,7 +177,7 @@ export default function CitizenDashboard() {
                     <li>Egg shells, tea bags</li>
                     <li>Garden dry/wet leaves</li>
                   </ul>
-                  <div className="mt-2" style={{ color: '#059669', fontSize: 12, fontWeight: 600 }}>
+                  <div className="mt-2" style={{ color: '#059669', fontSize: 11.5, fontWeight: 600 }}>
                     Processed into compost & Bio-CNG
                   </div>
                 </div>
@@ -189,7 +189,7 @@ export default function CitizenDashboard() {
                   <span style={{ width: 14, height: 14, borderRadius: '50%', background: '#3b82f6' }} />
                   <b style={{ color: '#1d4ed8' }}>Blue Bin: Dry Waste</b>
                 </div>
-                <div className="cell-sub" style={{ fontSize: 13, lineHeight: 1.5 }}>
+                <div className="cell-sub" style={{ fontSize: 12, lineHeight: 1.5 }}>
                   <b>What goes here:</b>
                   <ul style={{ paddingLeft: 18, marginTop: 4 }}>
                     <li>Plastic bottles & covers</li>
@@ -197,7 +197,7 @@ export default function CitizenDashboard() {
                     <li>Cardboard cartons</li>
                     <li>Metal tins & glass containers</li>
                   </ul>
-                  <div className="mt-2" style={{ color: '#2563eb', fontSize: 12, fontWeight: 600 }}>
+                  <div className="mt-2" style={{ color: '#2563eb', fontSize: 11.5, fontWeight: 600 }}>
                     Sorted at Material Recovery Facilities
                   </div>
                 </div>
@@ -209,7 +209,7 @@ export default function CitizenDashboard() {
                   <span style={{ width: 14, height: 14, borderRadius: '50%', background: '#ef4444' }} />
                   <b style={{ color: '#b91c1c' }}>Red Bin: Domestic Hazard</b>
                 </div>
-                <div className="cell-sub" style={{ fontSize: 13, lineHeight: 1.5 }}>
+                <div className="cell-sub" style={{ fontSize: 12, lineHeight: 1.5 }}>
                   <b>What goes here:</b>
                   <ul style={{ paddingLeft: 18, marginTop: 4 }}>
                     <li>Expired medicines & syringes</li>
@@ -217,7 +217,7 @@ export default function CitizenDashboard() {
                     <li>Sanitary pads & diapers</li>
                     <li>Tube lights & insect sprays</li>
                   </ul>
-                  <div className="mt-2" style={{ color: '#dc2626', fontSize: 12, fontWeight: 600 }}>
+                  <div className="mt-2" style={{ color: '#dc2626', fontSize: 11.5, fontWeight: 600 }}>
                     Safely incinerated under medical norms
                   </div>
                 </div>
@@ -229,7 +229,7 @@ export default function CitizenDashboard() {
                   <span style={{ width: 14, height: 14, borderRadius: '50%', background: '#a855f7' }} />
                   <b style={{ color: '#7e22ce' }}>Purple: E-Waste</b>
                 </div>
-                <div className="cell-sub" style={{ fontSize: 13, lineHeight: 1.5 }}>
+                <div className="cell-sub" style={{ fontSize: 12, lineHeight: 1.5 }}>
                   <b>What goes here:</b>
                   <ul style={{ paddingLeft: 18, marginTop: 4 }}>
                     <li>Alkaline / Li-ion batteries</li>
@@ -237,7 +237,7 @@ export default function CitizenDashboard() {
                     <li>Old smartphones & laptops</li>
                     <li>Broken electronic toys</li>
                   </ul>
-                  <div className="mt-2" style={{ color: '#9333ea', fontSize: 12, fontWeight: 600 }}>
+                  <div className="mt-2" style={{ color: '#9333ea', fontSize: 11.5, fontWeight: 600 }}>
                     Dismantled for precious metals
                   </div>
                 </div>

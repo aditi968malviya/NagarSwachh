@@ -1,5 +1,5 @@
 import { authorize } from '../middleware/auth.js';
-import { ah, httpError } from '../utils.js';
+import { ah, httpError } from '../utils/utils.js';
 
 const STRIP = ['_id', '__v', 'createdAt', 'updatedAt', 'stats'];
 

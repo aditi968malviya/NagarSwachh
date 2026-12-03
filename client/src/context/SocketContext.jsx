@@ -44,7 +44,7 @@ export function SocketProvider({ children }) {
         toast((t) => (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
             <b>New Complaint: {req.code}</b>
-            <span style={{ fontSize: 13 }}>{req.type} · {req.ward?.name || 'Area'}</span>
+            <span style={{ fontSize: 12 }}>{req.type} · {req.ward?.name || 'Area'}</span>
           </div>
         ), { icon: '📢', duration: 4000 });
       }

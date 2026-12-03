@@ -87,9 +87,9 @@ export default function OperatorDashboard() {
 
             <div className="hero-score" style={{ borderLeft: '1px solid rgba(255,255,255,0.12)', paddingLeft: 24 }}>
               <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-                <span className="score-title" style={{ fontSize: 13, textTransform: 'uppercase' }}>Today's Tonnage Logged</span>
-                <b style={{ fontSize: 32, color: '#fff' }}>{fmtNum(summary.total, 1)} <span style={{ fontSize: 16, fontWeight: 500 }}>tonnes</span></b>
-                <span style={{ fontSize: 13, color: '#a1a1aa' }}>{summary.trips || entries.length} collection trips recorded today</span>
+                <span className="score-title" style={{ fontSize: 11.5, textTransform: 'uppercase' }}>Today's Tonnage Logged</span>
+                <b style={{ fontSize: 24, color: '#fff' }}>{fmtNum(summary.total, 1)} <span style={{ fontSize: 13, fontWeight: 500 }}>tonnes</span></b>
+                <span style={{ fontSize: 12, color: '#a1a1aa' }}>{summary.trips || entries.length} collection trips recorded today</span>
               </div>
             </div>
           </section>
@@ -101,7 +101,7 @@ export default function OperatorDashboard() {
                 <Recycle size={22} />
               </span>
               <div style={{ flex: 1 }}>
-                <div style={{ fontWeight: 600, fontSize: 15 }}>Record Ward Collection</div>
+                <div style={{ fontWeight: 600, fontSize: 13.5 }}>Record Ward Collection</div>
                 <div className="cell-sub">Enter weighbridge wet/dry breakdown per vehicle trip</div>
               </div>
               <Plus size={18} style={{ color: 'var(--brand)' }} />
@@ -112,7 +112,7 @@ export default function OperatorDashboard() {
                 <Factory size={22} />
               </span>
               <div style={{ flex: 1 }}>
-                <div style={{ fontWeight: 600, fontSize: 15 }}>Log Plant Processing</div>
+                <div style={{ fontWeight: 600, fontSize: 13.5 }}>Log Plant Processing</div>
                 <div className="cell-sub">Record daily input, recovery, and downtime for recycling units</div>
               </div>
               <ArrowRight size={18} style={{ color: 'var(--text-muted)' }} />
@@ -123,7 +123,7 @@ export default function OperatorDashboard() {
                 <Mountain size={22} />
               </span>
               <div style={{ flex: 1 }}>
-                <div style={{ fontWeight: 600, fontSize: 15 }}>Record Landfill Inflow</div>
+                <div style={{ fontWeight: 600, fontSize: 13.5 }}>Record Landfill Inflow</div>
                 <div className="cell-sub">Log tipping tickets and rejected inert waste disposal</div>
               </div>
               <ArrowRight size={18} style={{ color: 'var(--text-muted)' }} />

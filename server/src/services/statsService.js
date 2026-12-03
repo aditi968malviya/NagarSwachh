@@ -5,7 +5,7 @@ import RecyclingPlant from '../models/RecyclingPlant.js';
 import PlantLog from '../models/PlantLog.js';
 import Landfill from '../models/Landfill.js';
 import LandfillEntry from '../models/LandfillEntry.js';
-import { round, pct } from '../utils.js';
+import { round, pct } from '../utils/utils.js';
 
 const byId = (rows) => new Map(rows.map((r) => [String(r._id), r]));
 

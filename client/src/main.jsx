@@ -25,7 +25,7 @@ ReactDOM.createRoot(document.getElementById('root')).render(
                   color: 'var(--text)',
                   border: '1px solid var(--border-strong)',
                   boxShadow: 'var(--shadow-lg)',
-                  fontSize: 13.5,
+                  fontSize: 12.5,
                 },
               }}
             />

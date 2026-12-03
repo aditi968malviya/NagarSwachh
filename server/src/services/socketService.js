@@ -1,7 +1,7 @@
 import { Server } from 'socket.io';
 import jwt from 'jsonwebtoken';
-import { JWT_SECRET } from './middleware/auth.js';
-import User from './models/User.js';
+import { JWT_SECRET } from '../middleware/auth.js';
+import User from '../models/User.js';
 
 let io = null;
 

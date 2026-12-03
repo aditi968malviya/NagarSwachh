@@ -21,7 +21,7 @@ import { ChartTooltip, Legend } from './ui';
 import { fmtDay, fmtNum, fmtPct } from '../utils/format';
 
 const axisProps = (chart) => ({
-  tick: { fill: chart.tick, fontSize: 11.5 },
+  tick: { fill: chart.tick, fontSize: 11 },
   tickLine: false,
   axisLine: { stroke: chart.axis },
 });
@@ -121,7 +121,7 @@ export function RateLineChart({ data, series, xKey = 'date', xFormatter = fmtDay
               y={target}
               stroke={chart.target}
               strokeDasharray="4 4"
-              label={{ value: `Target ${target}%`, position: 'insideTopRight', fill: chart.textMuted, fontSize: 11.5 }}
+              label={{ value: `Target ${target}%`, position: 'insideTopRight', fill: chart.textMuted, fontSize: 11 }}
             />
           )}
           {series.map((s, i) => (
@@ -159,7 +159,7 @@ export function RankBarChart({ data, labelKey, valueKey, valueLabel, target, max
           />
           {target !== undefined && <ReferenceLine x={target} stroke={chart.target} strokeDasharray="4 4" />}
           <Bar dataKey={valueKey} name={valueLabel} fill={chart.series[0]} radius={[0, 4, 4, 0]} maxBarSize={16}>
-            <LabelList dataKey={valueKey} position="right" formatter={(v) => `${fmtNum(v, 0)}${unit}`} style={{ fill: chart.textMuted, fontSize: 11.5 }} />
+            <LabelList dataKey={valueKey} position="right" formatter={(v) => `${fmtNum(v, 0)}${unit}`} style={{ fill: chart.textMuted, fontSize: 11 }} />
           </Bar>
         </BarChart>
       </ResponsiveContainer>
@@ -220,7 +220,7 @@ export function CompositionDonut({ data, size = 210 }) {
         </ResponsiveContainer>
         <div className="gauge-label" style={{ pointerEvents: 'none' }}>
           <div>
-            <b style={{ fontSize: 22 }}>{fmtNum(total, 0)}</b>
+            <b style={{ fontSize: 18 }}>{fmtNum(total, 0)}</b>
             <small>tonnes</small>
           </div>
         </div>
